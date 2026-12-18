@@ -3,7 +3,10 @@
   "hero": {
     "title": "English School",
     "subtitle": "Мовна студія StartSmart запрошує на цікаві заняття з польської та англійської мов",
-    "image": { "src": "/images/english-hero-cap.svg", "alt": "English School" },
+    "image": {
+      "src": "/images/english-hero-cap.svg",
+      "alt": "English School"
+    },
     "imageMode": "graphic",
     "overlay": "dark",
     "ctaLabel": "Починай смартово",
@@ -17,18 +20,17 @@
       "У нас ви навчитеся використовувати англійську та польську в реальному житті! Комунікативна методика — це чудовий спосіб для викладання мови, адже її головна мета — стати інструментом для спілкування з людьми у реальному житті.",
       "Лексичний підхід в класичному розумінні — це тлумачення мови як системи лексичних одиниць для всіх: дітей, підлітків, дорослих, туризму, граматика, медична англійська та багато іншого."
     ],
-    "image": { "src": "/images/berdPink.png", "alt": "StartSmart школа" }
+    "image": {
+      "src": "/images/berdPink.png",
+      "alt": "StartSmart школа"
+    }
   },
   "features": {
     "title": "НАШІ КУРСИ",
-    "items": [
-      { "icon": "🌍", "title": "Social English" },
-      { "icon": "✈️", "title": "Travel English" }
-    ],
     "courses": [
       {
-        "emoji": "🌍",
         "title": "Social English",
+        "emoji": "🌍",
         "image": {
           "src": "/images/social-english.jpg",
           "alt": "Social English course collage"
@@ -46,9 +48,18 @@
         ],
         "note": "А ще — будемо відслідковувати свій прогрес, вести словник та виконувати практичні завдання.",
         "stats": [
-          { "value": "84 topics / 42 lessons", "label": "Програма" },
-          { "value": "2 рази на тиждень", "label": "Графік" },
-          { "value": "4 місяці", "label": "Тривалість" }
+          {
+            "value": "84 topics / 42 lessons",
+            "label": "Програма"
+          },
+          {
+            "value": "2 рази на тиждень",
+            "label": "Графік"
+          },
+          {
+            "value": "4 місяці",
+            "label": "Тривалість"
+          }
         ],
         "footer": [
           "Міні-групи 3–5 людей",
@@ -56,8 +67,8 @@
         ]
       },
       {
-        "emoji": "✈️",
         "title": "Travel English",
+        "emoji": "✈️",
         "image": {
           "src": "/images/travel-english.jpg",
           "alt": "Travel English course collage"
@@ -74,25 +85,48 @@
         ],
         "note": "А ще — будемо відслідковувати свій прогрес, вести travel journal та підготуємо власний проєкт наприкінці курсу.",
         "stats": [
-          { "value": "65 topics / 33 lessons", "label": "Програма" },
-          { "value": "2 рази на тиждень", "label": "Графік" },
-          { "value": "4 місяці", "label": "Тривалість" }
+          {
+            "value": "65 topics / 33 lessons",
+            "label": "Програма"
+          },
+          {
+            "value": "2 рази на тиждень",
+            "label": "Графік"
+          },
+          {
+            "value": "4 місяці",
+            "label": "Тривалість"
+          }
         ],
         "footer": [
           "Міні-групи 3–5 людей",
           "Також можливі індивідуальні заняття"
         ]
       }
+    ],
+    "items": [
+      {
+        "icon": "🌍",
+        "title": "Social English"
+      },
+      {
+        "icon": "✈️",
+        "title": "Travel English"
+      }
     ]
   },
   "methodsTitle": "ВИДИ НАВЧАННЯ",
-  "methods": ["individual", "pair", "group"],
+  "methods": [
+    "individual",
+    "pair",
+    "group"
+  ],
   "ratesTitle": "ЦІНИ НА КУРСИ",
   "rates": [
     {
       "name": "ПАРНІ ЗАНЯТТЯ",
       "duration": "урок 60 хв.",
-      "price": "від 190 грн",
+      "price": "від 350 грн",
       "per": "за урок / з людини",
       "href": "/pair_classes",
       "btnLabel": "Детальніше",
@@ -101,7 +135,7 @@
     {
       "name": "ІНДИВІДУАЛЬНІ ЗАНЯТТЯ",
       "duration": "урок 55 хв.",
-      "price": "від 300 грн",
+      "price": "від 450 грн",
       "per": "за урок",
       "href": "/individual_classes",
       "btnLabel": "Детальніше",
@@ -110,7 +144,7 @@
     {
       "name": "ГРУПОВІ ЗАНЯТТЯ",
       "duration": "урок 80 хв.",
-      "price": "від 150 грн",
+      "price": "від 300 грн",
       "per": "за урок / з людини",
       "href": "/group_classes",
       "btnLabel": "Детальніше",
@@ -118,16 +152,21 @@
     }
   ],
   "teachersTitle": "ВИКЛАДАЧІ",
-  "teachers": ["anastasia", "valeria", "evgenia", "svitlana"],
+  "teachers": [
+    "anastasia",
+    "valeria",
+    "evgenia",
+    "svitlana"
+  ],
   "faqTitle": "ЧАСТІ ПИТАННЯ",
   "faq": [
     {
       "question": "Чи можна повернути оплату?",
-      "answer": "Так, ви можете повернути оплату за невикористані заняття. Зв'яжіться з нами через email або Telegram."
+      "answer": "Ні, оплата не повертається. Але Ви можете передати свої заняття обраній вами людині."
     },
     {
       "question": "Як проходять заняття?",
-      "answer": "Заняття проходять онлайн через Zoom, Skype або Teams. Після реєстрації ми надішлемо посилання на урок."
+      "answer": "Заняття проходять онлайн через Zoom або Teams. Після реєстрації ми надішлемо посилання на урок."
     },
     {
       "question": "Як записатися на пробний урок?",
