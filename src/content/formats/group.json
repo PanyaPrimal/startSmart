@@ -2,10 +2,16 @@
   "title": "ГРУПОВІ ЗАНЯТТЯ",
   "shortTitle": "В групі",
   "subtitle": "3-4 учня + викладач / урок 80-90 хв. Жива атмосфера та різноманітна практика",
-  "priceFrom": "від 250 грн / 80 хв.",
-  "heroImage": { "src": "/images/1111.png", "alt": "Групові заняття" },
+  "priceFrom": "від 300 грн / 80 хв",
+  "heroImage": {
+    "src": "/images/1111.png",
+    "alt": "Групові заняття"
+  },
   "heroOverlay": "pink",
-  "cardIcon": { "src": "/images/telegram1.png", "alt": "В групі" },
+  "cardIcon": {
+    "src": "/images/telegram1.png",
+    "alt": "В групі"
+  },
   "cardDescription": "3-4 учня + викладач / урок 80 хв. Групові заняття найкраще передають атмосферу використання мов у реальному житті.",
   "href": "/group_classes",
   "ratesNote": "Ціна на навчання з викладачем Світлана",
@@ -13,22 +19,28 @@
     {
       "name": "ПЕРШИЙ УРОК",
       "duration": "80–90 хв.",
-      "price": "250 грн",
+      "price": "300 грн",
       "per": "за урок",
+      "href": "#contact",
+      "btnLabel": "Записатися",
       "featured": false
     },
     {
       "name": "4 УРОКИ",
       "duration": "4 × 80 хв.",
-      "price": "900 грн",
+      "price": "1200 грн",
       "per": "пакет",
+      "href": "#contact",
+      "btnLabel": "Записатися",
       "featured": true
     },
     {
       "name": "8 УРОКІВ",
       "duration": "8 × 80 хв.",
-      "price": "1800 грн",
+      "price": "2400 грн",
       "per": "пакет",
+      "href": "#contact",
+      "btnLabel": "Записатися",
       "featured": false
     }
   ],
@@ -43,7 +55,7 @@
     },
     {
       "question": "Як проходять заняття?",
-      "answer": "Заняття проходять онлайн через Zoom, Skype або Teams. Після оплати ми надішлемо посилання та розклад."
+      "answer": "Заняття проходять онлайн через Zoom або Teams. Після оплати ми надішлемо посилання та розклад."
     },
     {
       "question": "Як обрати викладача?",
