@@ -3,7 +3,11 @@
   "hero": {
     "title": "Szkoła Językowa",
     "subtitle": "Jesteśmy małą szkołą językową! Lekcje dla każdego poziomu od A0 do C1",
-    "image": { "src": "/images/Hat_2.jpg", "alt": "Szkoła Językowa" },
+    "image": {
+      "src": "/images/Hat_2.jpg",
+      "alt": "Szkoła Językowa"
+    },
+    "imageMode": "cover",
     "overlay": "teal",
     "ctaLabel": "Co oferujemy?",
     "ctaHref": "#offer"
@@ -11,6 +15,10 @@
   "about": {
     "label": "Nasza oferta",
     "title": "Co oferujemy?",
+    "paragraphs": [
+      "Zachęcamy do pierwszej próbnej lekcji dla ustalenia poziomu i omówienia szczegółów. Proponujemy wolne terminy zajęć przez Zoom / Teams.",
+      "Proszę o kontakt przez email lub WhatsApp. <strong>Welcome! :)</strong>"
+    ],
     "bullets": [
       "Lekcje ukraińskiego, rosyjskiego, angielskiego i polskiego dla cudzoziemców",
       "Lekcje na każdym poziomie od A0 do C1",
@@ -18,20 +26,48 @@
       "Indywidualne i grupowe lekcje on-line",
       "Dla dzieci i dorosłych"
     ],
-    "paragraphs": [
-      "Zachęcamy do pierwszej próbnej lekcji dla ustalenia poziomu i omówienia szczegółów. Proponujemy wolne terminy zajęć przez Skype / Zoom / Teams.",
-      "Proszę o kontakt przez email lub WhatsApp. <strong>Welcome! :)</strong>"
-    ],
-    "image": { "src": "/images/berdPink_2.png", "alt": "Szkoła językowa" }
+    "image": {
+      "src": "/images/berdPink_2.png",
+      "alt": "Szkoła językowa"
+    }
   },
   "ratesTitle": "ЦІНИ / CENY",
   "rates": [
-    { "name": "Lekcje indywidualne", "duration": "60 хв / 60 min", "price": "60 zł", "per": "za godzinę", "featured": false },
-    { "name": "Lekcje parne", "duration": "60 хв / 60 min", "price": "45 zł", "per": "za godzinę / od osoby", "featured": true },
-    { "name": "Lekcje grupowe", "duration": "80–90 хв / min", "price": "35 zł", "per": "za godzinę / od osoby", "featured": false }
+    {
+      "name": "Lekcje indywidualne",
+      "duration": "60 хв / 60 min",
+      "price": "60 zł",
+      "per": "za godzinę",
+      "href": "#contact",
+      "btnLabel": "Записатися",
+      "featured": false
+    },
+    {
+      "name": "Lekcje parne",
+      "duration": "60 хв / 60 min",
+      "price": "45 zł",
+      "per": "za godzinę / od osoby",
+      "href": "#contact",
+      "btnLabel": "Записатися",
+      "featured": true
+    },
+    {
+      "name": "Lekcje grupowe",
+      "duration": "80–90 хв / min",
+      "price": "35 zł",
+      "per": "za godzinę / od osoby",
+      "href": "#contact",
+      "btnLabel": "Записатися",
+      "featured": false
+    }
   ],
   "teachersTitle": "Poznaj naszych lektorów",
-  "teachers": ["evgenia", "svitlana", "anastasia", "valeria"],
+  "teachers": [
+    "evgenia",
+    "svitlana",
+    "anastasia",
+    "valeria"
+  ],
   "contact": {
     "title": "Kontakt / Зв'яжіться",
     "text": "Pytania? Napisz do nas! Zawsze chętnie odpowiemy.",
